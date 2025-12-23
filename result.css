@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, sans-serif;
+  background: #f6f4f0;
+  color: #111;
+  text-align: center;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+  margin-top: 48px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffd600;
+  padding: 6px 14px;
+  font-weight: 700;
+  transform: skew(-10deg);
+}
+
+.badge span {
+  display: inline-block;
+  transform: skew(10deg);
+}
+
+.title {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ================= MAIN ================= */
+
+.container {
+  max-width: 900px;
+  margin: 80px auto 40px;
+  padding: 0 24px;
+}
+
+/* ================= PROGRESS ================= */
+
+.progressWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* BAR */
+.resultBar {
+  position: relative;
+  width: 620px;
+  height: 64px;
+  border-radius: 64px;
+  background: #eaeaea;
+  overflow: hidden;
+}
+
+/* GREEN */
+.greenBar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 0%;
+  background: #39c43c;
+  transition: width 1s ease;
+}
+
+/* RED */
+.redBar {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 0%;
+  background: #ff7b7b;
+  transition: width 1s ease;
+}
+
+/* ================= SIDE LABELS ================= */
+
+.sideLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sideLabel.left {
+  flex-direction: row-reverse;
+}
+
+.percent {
+  min-width: 32px;
+}
+
+.greenText {
+  color: #1e8e22;
+}
+
+.redText {
+  color: #c62828;
+}
+
+.line {
+  width: 18px;
+  height: 2px;
+  background: currentColor;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.green {
+  background: #1e8e22;
+}
+
+.dot.red {
+  background: #c62828;
+}
+
+/* ================= SCORE ================= */
+
+.score {
+  margin-top: 16px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ================= MESSAGE ================= */
+
+.message {
+  margin: 40px 0 24px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ================= BUTTON ================= */
+
+.retryBtn {
+  background: #1dbf38;
+  border: none;
+  color: #fff;
+  padding: 12px 32px;
+  font-size: 24px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ================= SHARE ================= */
+
+.share {
+  margin-top: 60px;
+  color: #555;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.icons span {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  margin: 40px 0 16px;
+  font-size: 16px;
+  color: #666;
+}
